@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalLedger — Zero-Upload Bank Statement PDF to CSV, Excel &amp; QuickBooks ($24 Once)</title>
+  <meta name="description" content="Convert bank statement PDFs to CSV, Excel, QuickBooks (.qbo), and Xero 100% locally in your browser. Zero cloud uploads, automatic balance reconciliation, $24 one-time." />
+  <link rel="canonical" href="https://ledger.meloza.app/" />
+  <meta property="og:title" content="LocalLedger — Zero-Upload Bank Statement PDF to CSV / Excel / QBO ($24 Once)" />
+  <meta property="og:description" content="Stop paying $49/mo to upload private bank statements to the cloud. Convert locally in your browser with automatic $0.00 balance verification." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    
+    <header class="site-hdr">
+      <a class="brand" href="./index.html">Local<span>Ledger</span> <span class="brand-tag">Zero-Upload · Offline Safe</span></a>
+      <nav class="nav-links"><a href="#tool">Live Converter</a><a href="#why">Why Zero-Upload?</a><a href="#pricing" class="cta-sm">Get Lifetime Pro ($24)</a></nav>
+    </header>
+    
+        <section class="hero">
+          <div class="eyebrow">Built from r/Bookkeeping &amp; Trustpilot 1-star complaints · $0/mo forever</div>
+          <h1>Convert Bank Statement PDFs to CSV, Excel &amp; QuickBooks — Without Uploading Them to Anyone's Cloud.</h1>
+          <p class="lead">
+            Stop paying <strong>$49/month</strong> to cloud SaaS tools (or getting trapped by "$1.99 trial → $49/mo" PDF scam sites).
+            LocalLedger parses your statements <strong>100% inside your browser</strong>, reconciles every running balance down to <strong>$0.00</strong>,
+            and exports clean CSV, Excel, QuickBooks <code>.qbo</code>, and Xero files.
+          </p>
+          <div class="trust-strip">
+            <span>✓ Airplane-mode safe (literally 0 KB sent over network)</span>
+            <span>✓ Automatic running-balance math verification</span>
+            <span>✓ Multi-month PDF merge + auto-categorization</span>
+            <span>✓ $24 once — never pay a monthly fee again</span>
+          </div>
+          
+        <div class="video-showcase">
+          <video autoplay muted loop playsinline controls poster="./assets/demo-poster.jpg">
+            <source src="./assets/localledger-demo-16x9.mp4" type="video/mp4" />
+          </video>
+        </div>
+        </section>
+
+    <section class="tool-shell" id="tool">
+      <div class="tool-topbar">
+        <span class="pro-badge" id="ll-pro-badge">Loading...</span>
+        <span class="privacy-pill">✈ 0 KB Uploaded · Disconnect Wi-Fi &amp; Test It</span>
+      </div>
+
+      <div class="dropzone" id="ll-dropzone">
+        <input type="file" id="ll-file-input" accept="application/pdf,.pdf" multiple hidden />
+        <h3>Drop One or More Bank Statement PDFs Here</h3>
+        <p>Parsed 100% in your browser memory using native decompression — nothing ever leaves your computer.</p>
+        <div class="drop-actions">
+          <button type="button" class="btn btn-dark" onclick="event.stopPropagation();document.getElementById('ll-file-input').click();">Choose Bank PDF(s)</button>
+          <button type="button" class="btn btn-ghost" id="ll-btn-sample">✨ Load Sample Chase Business PDF (26 Txns)</button>
+        </div>
+      </div>
+
+      <div class="ll-status" id="ll-status">Ready — drop a text-based bank statement PDF or click "Load Sample Chase Business PDF" to see instant local parsing + reconciliation.</div>
+
+      <div class="stats-grid" id="ll-stats"></div>
+
+      <div class="export-bar">
+        <button type="button" class="btn btn-dark" id="ll-btn-csv">⬇ Export Clean CSV</button>
+        <button type="button" class="btn btn-primary" id="ll-btn-excel">📊 Export Excel (.xls) · Pro</button>
+        <button type="button" class="btn btn-ghost" id="ll-btn-qbo">🧾 Export QuickBooks (.qbo) · Pro</button>
+        <button type="button" class="btn btn-ghost" id="ll-btn-xero">📘 Export Xero CSV · Pro</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Description</th>
+              <th>Category</th>
+              <th class="num">Debit</th>
+              <th class="num">Credit</th>
+              <th class="num">Balance</th>
+              <th class="num">Audit</th>
+            </tr>
+          </thead>
+          <tbody id="ll-tbody">
+            <tr><td colspan="7" style="text-align:center;color:#64748b;padding:24px;">No statement loaded yet — click "Load Sample Chase Business PDF" above to preview instant parsing.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <details class="paste-box">
+        <summary>Have a complex or encrypted bank PDF? Paste copied statement text here (100% local fallback)</summary>
+        <textarea id="ll-paste-area" placeholder="11/01/2026 STRIPE PAYOUT ACH CREDIT +4,820.00 23,270.00&#10;11/02/2026 AWS CLOUD INFRASTRUCTURE -312.40 22,957.60"></textarea>
+        <button type="button" class="btn btn-ghost" id="ll-btn-parse-paste">Parse Pasted Rows Locally</button>
+      </details>
+    </section>
+
+    
+        <section class="section" id="why">
+          <h2>Why Bookkeepers &amp; Founders Are Ditching $49/mo Cloud Converters</h2>
+          <p class="sub">Uploading client or business bank statements to random cloud servers is a compliance headache — and paying $588/year just to turn a PDF table into CSV is absurd.</p>
+          <div class="compare-grid">
+            <div class="card">
+              <h3>🚨 Sketchy "$1.99 Trial" PDF Sites</h3>
+              <ul>
+                <li>Lure you in for $1.99, then silently charge <strong>$49.99/month</strong></li>
+                <li>Impossible-to-find cancel buttons &amp; ignored refund emails</li>
+                <li>Your private financial statements sit on unknown servers</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>☁️ Enterprise Cloud Parsers ($39–$60/mo)</h3>
+              <ul>
+                <li>$468–$720/year subscription just to extract CSV/QBO files</li>
+                <li>Strict monthly page caps &amp; per-client seat pricing</li>
+                <li>Forces client bank PDFs through third-party cloud storage</li>
+              </ul>
+            </div>
+            <div class="card" style="border-color:#0f766e;background:#f4fbf9;">
+              <h3>🔒 LocalLedger Browser Studio ($24 Once)</h3>
+              <ul>
+                <li><strong>100% local in-browser PDF parsing</strong> — verify with DevTools Network tab (0 requests!)</li>
+                <li><strong>Auto running-balance reconciliation</strong> flags any missing penny instantly</li>
+                <li><strong>Direct accounting exports</strong>: Clean CSV, Multi-Sheet Excel, QuickBooks <code>.qbo</code>, Xero CSV</li>
+                <li><strong>Keep the standalone offline file forever</strong> — zero subscription, zero lock-in</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="pricing">
+          <div class="pricing-box">
+            <div class="pricing-top">
+              <div>
+                <div style="color:#34d399;font-weight:800;font-size:0.82rem;text-transform:uppercase;letter-spacing:0.06em;">Founding Bookkeeper Lifetime License</div>
+                <h2 style="text-align:left;margin:4px 0 0;color:#fff;">LocalLedger Pro + Offline App</h2>
+              </div>
+              <div class="price-tag">$24 <small>USD once · save $560+/yr</small></div>
+            </div>
+            <ul>
+              <li>✓ Unlimited pages &amp; unlimited transactions locally</li>
+              <li>✓ Batch drop 12 monthly PDFs → 1 merged annual ledger</li>
+              <li>✓ Multi-Sheet Excel (.xls) with Cash Flow Summary tab</li>
+              <li>✓ QuickBooks Web Connect (.qbo) + Xero CSV export</li>
+              <li>✓ Automatic running-balance reconciliation audit</li>
+              <li>✓ Instant download: Standalone Offline HTML5 App (.zip)</li>
+            </ul>
+            <a class="btn btn-primary" href="https://www.creem.io/product/prod_1YoDsZlybYhgM2giRSyiY0" target="_blank" rel="noopener">
+              Get LocalLedger Pro Lifetime ($24 One-Time) →
+            </a>
+            <div class="guarantee">Instant automated download after Creem checkout · 14-day no-questions-asked refund guarantee · support@meloza.app</div>
+          </div>
+        </section>
+    
+    <footer class="site-ftr">
+      <div>© 2026 LocalLedger by Meloza · Built for bookkeepers &amp; SMBs tired of $49/mo cloud bank-statement traps.</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="./terms.html">Terms</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./refund.html">Refunds</a>
+        <a href="mailto:support@meloza.app">support@meloza.app</a>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/localledger.js"></script>
+</body>
+</html>

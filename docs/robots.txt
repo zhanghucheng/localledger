@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ledger.meloza.app/sitemap.xml
