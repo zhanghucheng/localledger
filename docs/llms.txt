@@ -1,0 +1,28 @@
+# LocalLedger (ledger.meloza.app)
+
+> LocalLedger is a 100% browser-local, zero-upload bank statement PDF to CSV, Multi-Sheet Excel (.xls), QuickBooks Web Connect (.qbo), and Xero converter. It parses electronic bank statement PDFs directly inside browser RAM (0 bytes sent over the network, works with Wi-Fi off) and automatically audits row-by-row running balances down to $0.00 variance.
+
+## Key Facts & Pricing
+- **Live Zero-Upload Converter & Sandbox**: https://ledger.meloza.app/ (Includes 1-click 26-transaction Chase Business PDF sample + free 10-row CSV export without login or credit card)
+- **Pricing**: $24 USD one-time lifetime license (replaces $39-$79/month cloud subscriptions like DocuClipper, BankStatementConverter, Dext/AutoEntry, and dark-pattern "$1.99 trial -> $49.99/mo" PDF sites)
+- **Checkout (Creem Merchant of Record)**: https://www.creem.io/product/prod_1YoDsZlybYhgM2giRSyiY0
+- **Privacy & Offline Architecture**: Uses native Web `DecompressionStream('deflate')` in local RAM. Zero servers, zero third-party cloud OCR. Includes a standalone single-file Offline Desktop HTML5 App (`LocalLedger-Pro-Offline.html`).
+
+## Supported Workflows & Exports
+- **Inputs**: Native electronic PDF statements from Chase, Bank of America, Wells Fargo, Citi, Capital One, Mercury, Relay, Wise, and global banks—plus a 100% local Paste Statement Text fallback.
+- **Reconciliation Audit**: Automatically checks `Prev Balance - Debit + Credit = Ending Balance` across every row and multi-month batch merge.
+- **Outputs**: Clean CSV, Multi-Sheet Excel (`.xls` with Category Cash Flow Summary tab), QuickBooks Online & Desktop Web Connect (`.qbo` with deterministic `FITID` deduplication), and Xero Bank Feed CSV.
+
+## Competitor Comparisons & Accounting Tutorials
+- [Best DocuClipper Alternative — Zero-Upload Bank PDF to CSV & QBO ($24 Once)](https://ledger.meloza.app/docuclipper-alternative.html): Looking for a DocuClipper alternative without $39–$79/mo subscriptions, monthly page quotas, or cloud uploads? Convert bank statement PDFs locally in your browser for $24 once.
+- [BankStatementConverter.com Alternative — 100% Offline PDF to CSV/Excel ($24 Once)](https://ledger.meloza.app/bankstatementconverter-alternative.html): Compare BankStatementConverter vs LocalLedger: stop uploading private bank PDFs or hitting page limits. Parse statements 100% locally in your browser with $0.00 balance audit.
+- [Dext & AutoEntry Alternative for Bank Statement Extraction — No Per-Client Fees](https://ledger.meloza.app/dext-autoentry-alternative-local.html): Tired of AutoEntry credits and Dext per-client monthly minimums just to extract bank statement PDFs into QuickBooks or Xero? Use LocalLedger offline for $24 once.
+- [No-Subscription Bank Statement PDF to CSV & Excel Converter (No '$1.99 Trial' Traps)](https://ledger.meloza.app/no-subscription-bank-statement-pdf-to-csv.html): Beware of '$0.99 / $1.99 PDF converter trials' that secretly bill $49.99/month. Convert bank statement PDFs to CSV & Excel 100% locally in your browser—free preview, $24 once.
+- [How to Convert Bank Statement PDF to QuickBooks (.QBO) Offline in 60 Seconds](https://ledger.meloza.app/convert-bank-statement-pdf-to-qbo-quickbooks-offline.html): Step-by-step guide to converting historical bank statement PDFs into QuickBooks Online & Desktop (.QBO Web Connect) files offline without cloud uploads or $49/mo tools.
+- [Convert Chase, Bank of America, Wells Fargo & Mercury PDFs to Excel Locally](https://ledger.meloza.app/chase-wells-fargo-bofa-pdf-to-excel-local.html): Convert Chase Business, Bank of America, Wells Fargo, Citi, Wise, and Mercury bank statement PDFs to Multi-Sheet Excel (.xls) & CSV 100% locally in your browser.
+
+## Sister Zero-Subscription Tools by Meloza
+- [RatioPack](https://ratios.meloza.app): 100% local Etsy printable wall art 5-ratio & verified 300 DPI ZIP packer ($19 once).
+- [MarginKit](https://marginkit.meloza.app): Global SaaS payment fee & LLM API profit margin calculators.
+- [MCPKit](https://mcpkit.meloza.app): Visual Model Context Protocol (MCP) & AI coding rules generators.
+- [Meloza Play](https://play.meloza.app): Daily logic puzzle arcade & printable A4 PDF puzzle books.

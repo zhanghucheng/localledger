@@ -1,3 +1,18 @@
 User-agent: *
 Allow: /
+Disallow: /claim.html
+Disallow: /downloads/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 Sitemap: https://ledger.meloza.app/sitemap.xml

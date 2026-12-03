@@ -132,6 +132,28 @@ details.paste-box textarea { width: 100%; min-height: 90px; margin: 10px 0 8px; 
 .video-showcase video { width: 100%; display: block; }
 
 .prose { max-width: 780px; margin: 36px auto; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 30px; }
+.hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 0 auto 22px; }
+.hero-actions .btn { padding: 13px 22px; font-size: 0.98rem; }
+.savings-note { font-size: 0.82rem; color: var(--pos); font-weight: 700; margin-top: -10px; margin-bottom: 20px; }
+.comp-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: #fff; margin: 22px 0; }
+.comp-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.comp-table th, .comp-table td { padding: 13px 16px; border-bottom: 1px solid var(--border); text-align: left; }
+.comp-table th { background: var(--surface-alt); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.comp-table td.hl, .comp-table th.hl { background: #f0fdf9; font-weight: 700; color: var(--ink); }
+.faq-list { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+details.faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+details.faq-item summary { cursor: pointer; font-weight: 700; font-size: 1rem; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+details.faq-item summary::-webkit-details-marker { display: none; }
+details.faq-item summary::after { content: "+"; font-size: 1.25rem; color: var(--accent); font-weight: 800; }
+details.faq-item[open] summary::after { content: "−"; }
+details.faq-item p { margin: 10px 0 0; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 18px; }
+.guide-card { display: block; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; color: var(--ink); transition: border-color 0.15s ease, transform 0.1s ease; }
+.guide-card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+.guide-card strong { display: block; font-size: 0.98rem; margin-bottom: 5px; color: var(--ink); }
+.guide-card span { display: block; font-size: 0.84rem; color: var(--muted); }
+.sister-strip { margin-top: 28px; padding: 18px 22px; background: var(--surface-alt); border: 1px solid var(--border); border-radius: 14px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 0.88rem; }
+.sister-links { display: flex; gap: 14px; flex-wrap: wrap; font-weight: 700; }
 .site-ftr {
   margin-top: 40px; padding: 24px 0 40px; border-top: 1px solid var(--border);
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; font-size: 0.86rem; color: var(--muted);

@@ -2,5 +2,6 @@
   "domain": "ledger.meloza.app",
   "creem_url": "https://www.creem.io/product/prod_1YoDsZlybYhgM2giRSyiY0",
   "price_usd": 24,
-  "has_demo_video": true
+  "has_demo_video": true,
+  "indexnow_key": "9d2f6a8c4e1b7d3a5f0c8e2b6a9d4f1c"
 }
