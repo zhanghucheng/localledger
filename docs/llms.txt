@@ -22,6 +22,7 @@
 - [Convert Chase, Bank of America, Wells Fargo & Mercury PDFs to Excel Locally](https://ledger.meloza.app/chase-wells-fargo-bofa-pdf-to-excel-local.html): Convert Chase Business, Bank of America, Wells Fargo, Citi, Wise, and Mercury bank statement PDFs to Multi-Sheet Excel (.xls) & CSV 100% locally in your browser.
 
 ## Sister Zero-Subscription Tools by Meloza
+- [StepCast](https://stepcast.meloza.app): 15-second auto-zoom interactive SOP, bug-repro & 1280px Loupe Poster recorder for Mac, Windows, Chrome & Firefox ($0 Free / $9 Pro).
 - [RatioPack](https://ratios.meloza.app): 100% local Etsy printable wall art 5-ratio & verified 300 DPI ZIP packer ($19 once).
 - [MarginKit](https://marginkit.meloza.app): Global SaaS payment fee & LLM API profit margin calculators.
 - [MCPKit](https://mcpkit.meloza.app): Visual Model Context Protocol (MCP) & AI coding rules generators.
